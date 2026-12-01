@@ -6,7 +6,7 @@ I design and run the backend systems that have to stay up: authentication layers
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
-  <img alt="5 channels integrated, 3 production go-lives, 10M+ daily requests, 9x search effectiveness, 1,000+ production tickets resolved" src="assets/numbers-light.svg" width="100%">
+  <img alt="5 sales channels integrated, 3 production go-lives, 10M+ daily requests, 9x search effectiveness, 1,000+ production issues resolved" src="assets/numbers-light.svg" width="100%">
 </picture>
 
 ## Systems I've built
@@ -30,9 +30,9 @@ I design and run the backend systems that have to stay up: authentication layers
 
 ## How I build
 
-- **Fail safe, not silent.** Retries, reconciliation and audit trails, so a large data load is complete and provable.
-- **Never send twice.** Idempotent delivery and deduplication, so retries and redeploys don't double-notify users.
-- **Ship in stages.** New controls go out behind config flags and are switched on gradually.
+- **Fail loudly, recover safely.** Retries, reconciliation and audit trails, so a large data load is complete and provable.
+- **Never send twice.** Idempotent, effectively-once delivery with deduplication, so retries and redeploys don't double-notify users.
+- **Ship in stages.** New controls go out behind feature flags with a progressive rollout.
 - **Rehearse the cutover.** Dry runs and mock runs before go-live, so the overnight cutover holds no surprises.
 
 ## In the press
